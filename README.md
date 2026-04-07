@@ -1,3 +1,5 @@
+Project Link - https://github.com/Devv2912/java-notes
+
 # 📝 Password-Protected Notes Application (Java)
 
 ## 📌 Project Overview
@@ -176,9 +178,19 @@ notesapp/
 
 ---
 
-## 👨‍💻 Author
-
-**Suyogya**
+ Individual Contribution of Dev Anurag Varshney: Frontend Developer (UI/UX Design):
+ 
+• Designed and developed the Graphical User Interface (GUI) using Java Swing.  
+• Implemented main UI screens including Login, Registration, and Dashboard.  
+• Worked with Swing components such as JFrame, JPanel, JButton, JTextField, 
+JTextArea, JList, and JScrollPane.  
+• Applied layout managers like BorderLayout and FlowLayout to structure the 
+interface.  
+• Enhanced user experience by creating a clean and intuitive layout for note 
+viewing and interaction.  
+• Implemented custom ListCellRenderer to display notes in a card-like format.  
+• Improved usability by adding search bar, popups, and proper spacing between 
+components. 
 
 ---
 
